@@ -34,6 +34,8 @@ a{color:var(--accent)}nav{font-size:.9em;color:var(--muted);margin-bottom:24px}n
 <h2>5. Purchases (Apple and RevenueCat)</h2>
 <p>Subscriptions and purchases go through Apple. We never see your payment details; Apple's privacy policy applies to them.</p>
 <p>So that the app recognises your purchases and we can analyse sales, we use RevenueCat. RevenueCat receives the random app ID, Apple's purchase receipts (product, date, price, currency, country, trial, cancellation or renewal) and device data such as model, iOS version and IP address. Apple reports subscription changes directly to RevenueCat. RevenueCat forwards purchase events (without payment details) to our PostHog account.</p>
+
+<p><strong>Creator code:</strong> If you enter a creator code (for example from someone who recommends DrawFast), we store this code together with the random app ID at RevenueCat and PostHog. This lets us see which purchases came through which code so we can pay that person a share. The person behind the code does not learn who you are, only how many purchases came through their code. The app loads the list of valid codes from this website.</p>
 <p><strong>Legal basis:</strong> performing the contract for your purchase (Art. 6(1)(b) GDPR) and our legitimate interest in analysing our sales (Art. 6(1)(f) GDPR).</p>
 <p><strong>Who:</strong> RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA, as our processor. Transfers to the US are covered by EU Standard Contractual Clauses.</p>
 <p><strong>How long:</strong> as long as you use the app and legal retention duties apply.</p>
