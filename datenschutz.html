@@ -7,7 +7,7 @@ h1{font-size:1.8em;line-height:1.2}h2{font-size:1.2em;margin-top:2em}
 a{color:var(--accent)}nav{font-size:.9em;color:var(--muted);margin-bottom:24px}nav a{margin-right:12px}</style></head>
 <body><main><nav><a href="./">DrawFast</a><a href="privacy.html">Privacy</a><a href="datenschutz.html">Datenschutz</a><a href="support.html">Support</a></nav>
 <h1>Datenschutzerklärung für DrawFast</h1>
-<p>Stand: 21. Dezember 2026</p>
+<p>Stand: 23. Dezember 2026</p>
 <h2>1. Wer verantwortlich ist</h2>
 <p>Matthis Linck, Hettlingshöhe 2, 37627 Deensen, Deutschland<br>E-Mail: <a href="mailto:support@drawfast.app">support@drawfast.app</a></p>
 <h2>2. Kurz gesagt</h2>
@@ -15,7 +15,7 @@ a{color:var(--accent)}nav{font-size:.9em;color:var(--muted);margin-bottom:24px}n
 <li>Du brauchst kein Konto. Wir kennen weder deinen Namen noch deine E-Mail-Adresse.</li>
 <li>Deine Zeichnungen und Fotos bleiben auf deinem iPhone.</li>
 <li>Keine Werbung, kein Tracking über andere Apps hinweg, kein Verkauf von Daten.</li>
-<li>Damit wir die App verbessern können, senden wir anonyme Nutzungsdaten an PostHog (Server in der EU). In der EU, im EWR, in Großbritannien und in der Schweiz passiert das nur, wenn du zustimmst. Du kannst es jederzeit unter Einstellungen &gt; „Nutzungsdaten teilen“ ausschalten.</li>
+<li>Damit wir die App verbessern können, senden wir pseudonyme Nutzungsdaten (ohne Namen, nur mit einer zufälligen ID) an PostHog (Server in der EU). In der EU, im EWR, in Großbritannien und in der Schweiz passiert das nur, wenn du zustimmst. Du kannst es jederzeit unter Einstellungen &gt; „Nutzungsdaten teilen“ ausschalten.</li>
 <li>Käufe wickelt Apple ab. Zur Prüfung deiner Käufe nutzen wir RevenueCat.</li>
 </ul>
 <h2>3. Daten, die nur auf deinem Gerät bleiben</h2>
@@ -33,9 +33,10 @@ a{color:var(--accent)}nav{font-size:.9em;color:var(--muted);margin-bottom:24px}n
 <p><strong>Wie lange:</strong> Nutzungsereignisse und Absturzberichte höchstens 12 Monate.</p>
 <h2>5. Käufe (Apple und RevenueCat)</h2>
 <p>Abos und Käufe laufen über Apple. Zahlungsdaten bekommen wir nie zu sehen; dafür gilt die Datenschutzerklärung von Apple.</p>
-<p>Damit die App deine Käufe erkennt und wir Käufe auswerten können, nutzen wir RevenueCat. RevenueCat erhält die zufällige App-ID, die Kaufbelege von Apple (Produkt, Datum, Preis, Währung, Land, Probezeit, Kündigung oder Verlängerung) sowie Gerätedaten wie Modell, iOS-Version und IP-Adresse. Apple meldet Änderungen an deinem Abo direkt an RevenueCat. RevenueCat leitet Kaufereignisse (ohne Zahlungsdaten) an unser PostHog-Konto weiter.</p>
+<p>Damit die App deine Käufe erkennt und wir Käufe auswerten können, nutzen wir RevenueCat. RevenueCat erhält die zufällige App-ID, die Kaufbelege von Apple (Produkt, Datum, Preis, Währung, Land, Probezeit, Kündigung oder Verlängerung) sowie Gerätedaten wie Modell, iOS-Version und IP-Adresse. Apple meldet Änderungen an deinem Abo direkt an RevenueCat. RevenueCat leitet Kaufereignisse (zum Beispiel Kauf, Probezeit, Verlängerung, Kündigung; ohne Zahlungsdaten) mit der zufälligen App-ID an unser PostHog-Konto weiter. Das geschieht auch, wenn du das Teilen von Nutzungsdaten (Abschnitt 4) abgelehnt hast, denn wir brauchen eine vollständige Übersicht unserer Verkäufe. Dabei gehen nur Kaufdaten und die zu deinem Kauf gespeicherten Merkmale (z. B. ein Creator-Code) mit, keine Angaben dazu, wie du die App nutzt.</p>
+<p><strong>Werbung im App Store:</strong> Hast du DrawFast über eine Anzeige im App Store gefunden, gibt uns Apple über seine Schnittstelle AdServices eine Angabe dazu, aus welcher Anzeigenkampagne der Download kam. Die App reicht diese Angabe an RevenueCat weiter. Dafür wird nicht die Werbe-ID (IDFA) genutzt und keine Tracking-Erlaubnis abgefragt; Daten aus anderen Apps oder Websites erhalten wir nicht. Rechtsgrundlage ist unser berechtigtes Interesse, zu erkennen, welche Werbung sich lohnt (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<p><strong>Creator-Code:</strong> Wenn du einen Creator-Code eingibst (z. B. von einer Person, die DrawFast empfiehlt), speichern wir diesen Code zusammen mit der zufälligen App-ID bei RevenueCat. So sehen wir, welche Käufe über welchen Code kamen, und können die Person daran beteiligen. Hast du dem Teilen von Nutzungsdaten zugestimmt (siehe Abschnitt 4), geht der Code außerdem an PostHog. Die Person hinter dem Code erfährt nicht, wer du bist, sondern nur, wie viele Käufe über ihren Code kamen. Rechtsgrundlage ist unser berechtigtes Interesse, Empfehlungen fair abzurechnen (Art. 6 Abs. 1 lit. f DSGVO). Um den Code zu prüfen, lädt die App die Liste der gültigen Codes von dieser Website, die bei GitHub Pages (GitHub Inc., USA) liegt; dabei sieht GitHub wie bei jedem Webseitenaufruf deine IP-Adresse. Dein Code wird dabei nicht übertragen.</p>
+<p><strong>Creator-Code:</strong> Wenn du einen Creator-Code eingibst (z. B. von einer Person, die DrawFast empfiehlt), speichern wir diesen Code zusammen mit der zufälligen App-ID bei RevenueCat. So sehen wir, welche Käufe über welchen Code kamen, und können die Person daran beteiligen. Der Code geht mit deinen Kaufereignissen auch an unser PostHog-Konto (siehe oben). Hast du dem Teilen von Nutzungsdaten zugestimmt (siehe Abschnitt 4), wird er dort außerdem mit deinen Nutzungsdaten verknüpft. Die Person hinter dem Code erfährt nicht, wer du bist, sondern nur, wie viele Käufe über ihren Code kamen. Rechtsgrundlage ist unser berechtigtes Interesse, Empfehlungen fair abzurechnen (Art. 6 Abs. 1 lit. f DSGVO). Um den Code zu prüfen, lädt die App die Liste der gültigen Codes von dieser Website, die bei GitHub Pages (GitHub Inc., USA) liegt; dabei sieht GitHub wie bei jedem Webseitenaufruf deine IP-Adresse. Dein Code wird dabei nicht übertragen.</p>
 <p><strong>Rechtsgrundlage:</strong> Erfüllung des Vertrags über deinen Kauf (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Auswertung unserer Verkäufe (Art. 6 Abs. 1 lit. f DSGVO).</p>
 <p><strong>Wer:</strong> RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA, als Auftragsverarbeiter. Die Übermittlung in die USA ist durch EU-Standardvertragsklauseln abgesichert.</p>
 <p><strong>Wie lange:</strong> solange du die App nutzt und gesetzliche Aufbewahrungspflichten bestehen.</p>
@@ -45,7 +46,7 @@ a{color:var(--accent)}nav{font-size:.9em;color:var(--muted);margin-bottom:24px}n
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Schreib uns dafür an <a href="mailto:support@drawfast.app">support@drawfast.app</a>. Weil wir dich nicht namentlich kennen, hilft es, wenn du ungefähr angibst, wann du die App genutzt hast.</p>
 <p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Behörde deines Wohnorts.</p>
 <h2>8. Kinder</h2>
-<p>DrawFast richtet sich an Menschen ab 13 Jahren. Wir sammeln wissentlich keine Daten von jüngeren Kindern.</p>
+<p>DrawFast ist inhaltlich für alle Altersgruppen geeignet (Altersfreigabe im App Store: 4+), ist aber keine App speziell für Kinder. Kinder und Jugendliche unter 16 Jahren sollten die App mit Erlaubnis ihrer Eltern nutzen; die Frage nach dem Teilen von Nutzungsdaten (Abschnitt 4) beantworten in diesem Fall die Eltern. Käufe in der App laufen über Apple, Eltern können sie dort mit „Kaufanfrage“ und „Bildschirmzeit“ steuern. Wir verlangen keinen Namen, keine E-Mail-Adresse und kein Alter. Wenn du als Elternteil möchtest, dass wir Daten zu deinem Kind löschen, schreib uns an support@drawfast.app.</p>
 <h2>9. Änderungen</h2>
 <p>Ändert sich die App, passen wir diese Erklärung an. Das Datum oben zeigt den aktuellen Stand.</p>
 </main></body></html>
